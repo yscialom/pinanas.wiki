@@ -6,7 +6,7 @@
 
 ## Security
 
-* OAuth2 server: [ory/hydra](https://github.com/ory/hydra)
+* OAuth2 server: Google/Facebook/Twitter/...
 * OAuth2 clients:  
- _ Nextcloud as OAuth2 client with [HTTP BasicAuth](https://github.com/nextcloud/user_external#basicauth)  
+ _ Nextcloud as OAuth2 client with [Social Login](https://github.com/zorn-v/nextcloud-social-login/blob/master/docs/sso/google.md)  
  _ ?
